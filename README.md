@@ -1,4 +1,3 @@
 # TestRepo
 Testing repository
-This is the first Markdown file of this repo.
-Tring this out.
+This repo is for testing the in-house pipelines from github
